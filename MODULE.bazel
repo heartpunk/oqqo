@@ -1,0 +1,4 @@
+module(name = "oqqo", version = "0.1.0")
+
+bazel_dep(name = "ifrl", version = "0.1.0")
+bazel_dep(name = "ayxg", version = "0.1.0")

@@ -1,0 +1,14 @@
+load("@ifrl//bazel/lean:defs.bzl", "lean_module")
+
+lean_module(
+    name = "Oqqo.Adapter",
+    src = "Oqqo/Adapter.lean",
+    options = {"weak.linter.concreteInstances": False},
+    module_name = "Oqqo.Adapter",
+    package_name = "oqqo",
+    external = True,
+    transitive_imports = True,
+    worker = True,
+    visibility = ["//visibility:public"],
+    deps = ["@ayxg//Ayxg/QfAbv:Step"],
+)
