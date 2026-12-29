@@ -2,3 +2,15 @@ module(name = "oqqo", version = "0.1.0")
 
 bazel_dep(name = "ifrl", version = "0.1.0")
 bazel_dep(name = "ayxg", version = "0.1.0")
+
+git_override(
+    module_name = "ifrl",
+    commit = "e976728d8d315092bd9ada34cb7f0c70639ba284",
+    remote = "https://github.com/heartpunk/ifrl.git",
+)
+
+git_override(
+    module_name = "ayxg",
+    commit = "c03dd2131f33d550095a13de626ec5b3369d9efa",
+    remote = "https://github.com/heartpunk/ayxg.git",
+)

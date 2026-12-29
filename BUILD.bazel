@@ -1,4 +1,5 @@
 load("@ifrl//bazel/lean:defs.bzl", "lean_module")
+load("@ifrl//bazel/lean:lean_checks.bzl", "lean_check_test")
 
 lean_module(
     name = "Oqqo.Adapter",
@@ -11,4 +12,15 @@ lean_module(
     worker = True,
     visibility = ["//visibility:public"],
     deps = ["@ayxg//Ayxg/QfAbv:Step"],
+)
+
+lean_check_test(
+    name = "proof_audit_test",
+    check_args = [
+        "-DwarningAsError=true",
+        "tests/ProofAudit.lean",
+    ],
+    data = ["tests/ProofAudit.lean"],
+    forbid_sorry_axiom = True,
+    deps = [":Oqqo.Adapter"],
 )

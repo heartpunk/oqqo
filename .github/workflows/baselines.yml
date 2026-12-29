@@ -1,0 +1,16 @@
+name: Suite CI baselines
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '41 4 * * *'
+permissions:
+  contents: read
+jobs:
+  baselines:
+    uses: heartpunk/ifrl/.github/workflows/suite-baselines.yml@e976728d8d315092bd9ada34cb7f0c70639ba284
+    with:
+      baseline-ref: e976728d8d315092bd9ada34cb7f0c70639ba284
+      python-nix-shell: '.'
+      lean-nix-shell: '.#lean'
