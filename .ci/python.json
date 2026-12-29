@@ -1,0 +1,5 @@
+{
+  "sources": ["python/oqqo"],
+  "pythonpath": ["python"],
+  "tests": [["-m", "unittest", "discover", "-s", "tests", "-v"]]
+}
