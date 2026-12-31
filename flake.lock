@@ -3,17 +3,17 @@
     "ayxg": {
       "flake": false,
       "locked": {
-        "lastModified": 1798746030,
-        "narHash": "sha256-wUH4UFET4S+40Bs7kbPscJ1bwKHBByO7c4dVIzUKGKo=",
+        "lastModified": 1798746666,
+        "narHash": "sha256-FbaoTS+Q+EoIlm+YnauysDzoY1oDqtJG9dS0TiQBios=",
         "owner": "heartpunk",
         "repo": "ayxg",
-        "rev": "7ccb93217f972c4c59b5929ded85b0312d9e4d87",
+        "rev": "ba92bb3094390fce6b3d361d86d98f955d377463",
         "type": "github"
       },
       "original": {
         "owner": "heartpunk",
         "repo": "ayxg",
-        "rev": "7ccb93217f972c4c59b5929ded85b0312d9e4d87",
+        "rev": "ba92bb3094390fce6b3d361d86d98f955d377463",
         "type": "github"
       }
     },

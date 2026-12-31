@@ -4,7 +4,7 @@
     ifrl.url = "github:heartpunk/ifrl/e976728d8d315092bd9ada34cb7f0c70639ba284";
     nixpkgs.follows = "ifrl/nixpkgs";
     ayxg = {
-      url = "github:heartpunk/ayxg/7ccb93217f972c4c59b5929ded85b0312d9e4d87";
+      url = "github:heartpunk/ayxg/ba92bb3094390fce6b3d361d86d98f955d377463";
       flake = false;
     };
   };
