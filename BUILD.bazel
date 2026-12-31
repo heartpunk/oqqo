@@ -24,3 +24,42 @@ lean_check_test(
     forbid_sorry_axiom = True,
     deps = [":Oqqo.Adapter"],
 )
+
+lean_module(
+    name = "Oqqo.Constraints",
+    src = "Oqqo/Constraints.lean",
+    options = {"weak.linter.concreteInstances": False},
+    module_name = "Oqqo.Constraints",
+    package_name = "oqqo",
+    external = True,
+    transitive_imports = True,
+    worker = True,
+    visibility = ["//visibility:public"],
+    deps = ["@ayxg//Ayxg/QfAbv:Subst"],
+)
+
+lean_module(
+    name = "Oqqo.Mapping",
+    src = "Oqqo/Mapping.lean",
+    options = {"weak.linter.concreteInstances": False},
+    module_name = "Oqqo.Mapping",
+    package_name = "oqqo",
+    external = True,
+    transitive_imports = True,
+    worker = True,
+    visibility = ["//visibility:public"],
+    deps = [":Oqqo.Constraints", "@ayxg//Ayxg/QfAbv:EnvProduct"],
+)
+
+lean_module(
+    name = "Oqqo.Pullback",
+    src = "Oqqo/Pullback.lean",
+    options = {"weak.linter.concreteInstances": False},
+    module_name = "Oqqo.Pullback",
+    package_name = "oqqo",
+    external = True,
+    transitive_imports = True,
+    worker = True,
+    visibility = ["//visibility:public"],
+    deps = [":Oqqo.Mapping", "@ayxg//Ayxg/QfAbv:SymbolicView"],
+)
