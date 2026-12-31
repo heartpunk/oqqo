@@ -11,6 +11,6 @@ git_override(
 
 git_override(
     module_name = "ayxg",
-    commit = "c03dd2131f33d550095a13de626ec5b3369d9efa",
+    commit = "7ccb93217f972c4c59b5929ded85b0312d9e4d87",
     remote = "https://github.com/heartpunk/ayxg.git",
 )
