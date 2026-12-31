@@ -1,6 +1,15 @@
 # OQQO
 
-Relate two representations of state. A guarded AYXG adapter presents a
+Relate two representations of state. [Mapping](Oqqo/Mapping.lean) fixes
+the valid domains and source quotient. A lossless mapping covers both domains
+and determines the source up to that quotient. [Pullback](Oqqo/Pullback.lean)
+transports the mapping along an AYXG symbolic view. [Constraints](Oqqo/Constraints.lean)
+preserves the existing FSOA predicate representation. Behavioral preservation
+through weak bisimulation is a further obligation on the systems using the mapping.
+
+## Reading through an adapter
+
+A guarded AYXG adapter presents a
 partial reading. The implementation provides two operations on that reading.
 
 * Populate an output valuation from a concrete input accepted by the guard.
